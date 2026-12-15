@@ -9,6 +9,7 @@ public:
                 pos = (diff < 0) ? -diff : diff;
                 pos++;
             }
+            pos++;
         }
         return pos;
     }
