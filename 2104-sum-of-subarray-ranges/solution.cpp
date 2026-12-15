@@ -10,7 +10,7 @@ public:
             for (int j = i; j < n; ++j) {
                 curMin = min(curMin, nums[j]);
                 curMax = max(curMax, nums[j]);
-                ans += 1LL * (curMax - curMin);
+                ans += (curMax - curMin);
             }
         }
         return ans;
