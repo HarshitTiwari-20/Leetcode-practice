@@ -1,0 +1,15 @@
+class Solution {
+public:
+    long long subArrayRanges(vector<int>& nums) {
+        int n = nums.size();
+        int pos = 0;
+        for( int i = 0; i < n; i++){
+            for(int j = i; j < n; j++){
+                int diff = nums[i] - nums[j];
+                pos = (diff < 0) ? -diff : diff;
+                pos++;
+            }
+        }
+        return pos;
+    }
+};
